@@ -1,0 +1,1886 @@
+{
+  "version": "19.0",
+  "generated": "2026-06-01",
+  "categories": {
+    "glossary.md": {
+      "label": "Glossary.Md",
+      "docs": [
+        {
+          "id": "glossary",
+          "title": "Glossary",
+          "file": "glossary.md",
+          "description": "external id",
+          "keywords": [],
+          "size_kb": 1.5
+        }
+      ]
+    },
+    "howtos/accounting_localization.md": {
+      "label": "Howtos Accounting Localization.Md",
+      "docs": [
+        {
+          "id": "howtos/accounting_localization",
+          "title": "Accounting localization",
+          "file": "howtos/accounting_localization.md",
+          "description": "On installing the `account <{GITHUB_PATH}/addons/account>`_ module, the localization module corresponding to the country code of the company is installed automatically.",
+          "keywords": [
+            "<field>",
+            "<record>"
+          ],
+          "size_kb": 11.7
+        }
+      ]
+    },
+    "howtos/company.md": {
+      "label": "Howtos Company.Md",
+      "docs": [
+        {
+          "id": "howtos/company",
+          "title": "Multi-company Guidelines",
+          "file": "howtos/company.md",
+          "description": "As of version 13.0, a user can be logged in to multiple companies at once. This allows the user to",
+          "keywords": [
+            "<field>",
+            "<form>",
+            "<group>",
+            "<record>",
+            "<sheet>",
+            "@api.depends",
+            "@api.depends_context",
+            "@api.onchange",
+            "Many2one",
+            "Record",
+            "Text",
+            "attribute",
+            "record.public",
+            "record.restricted",
+            "record.shareable"
+          ],
+          "size_kb": 7.5
+        }
+      ]
+    },
+    "howtos/connect_device.md": {
+      "label": "Howtos Connect Device.Md",
+      "docs": [
+        {
+          "id": "howtos/connect_device",
+          "title": "Connect with a device",
+          "file": "howtos/connect_device.md",
+          "description": "IoT Drivers allow any Odoo module to communicate in real-time with any device",
+          "keywords": [
+            "DeviceName",
+            "DriverName",
+            "InterfaceName",
+            "attribute",
+            "will"
+          ],
+          "size_kb": 5.7
+        }
+      ]
+    },
+    "howtos/create_reports.md": {
+      "label": "Howtos Create Reports.Md",
+      "docs": [
+        {
+          "id": "howtos/create_reports",
+          "title": "Create customized reports",
+          "file": "howtos/create_reports.md",
+          "description": "SQL views are a technique for creating customized reports to show data that cannot be",
+          "keywords": [
+            "ModuleReport",
+            "module.report",
+            "module_field"
+          ],
+          "size_kb": 4.2
+        }
+      ]
+    },
+    "howtos/frontend_owl_components.md": {
+      "label": "Howtos Frontend Owl Components.Md",
+      "docs": [
+        {
+          "id": "howtos/frontend_owl_components",
+          "title": "Use Owl components on the portal and website",
+          "file": "howtos/frontend_owl_components.md",
+          "description": "In this article, you will learn how you can leverage Owl components on the portal",
+          "keywords": [
+            "<t>",
+            "<template>",
+            "YourComponent"
+          ],
+          "size_kb": 6.6
+        }
+      ]
+    },
+    "howtos/javascript_client_action.md": {
+      "label": "Howtos Javascript Client Action.Md",
+      "docs": [
+        {
+          "id": "howtos/javascript_client_action",
+          "title": "Create a client action",
+          "file": "howtos/javascript_client_action.md",
+          "description": "A client action triggers an action that is entirely implemented in the client side.",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "<t>",
+            "MyClientAction"
+          ],
+          "size_kb": 1.2
+        }
+      ]
+    },
+    "howtos/javascript_field.md": {
+      "label": "Howtos Javascript Field.Md",
+      "docs": [
+        {
+          "id": "howtos/javascript_field",
+          "title": "Customize a field",
+          "file": "howtos/javascript_field.md",
+          "description": "Let's take an example where we want to extends the `BooleanField` to create a boolean field",
+          "keywords": [
+            "<field>",
+            "<span>",
+            "<t>",
+            "LateOrderBooleanField",
+            "MyTextField",
+            "an"
+          ],
+          "size_kb": 2.6
+        }
+      ]
+    },
+    "howtos/javascript_view.md": {
+      "label": "Howtos Javascript View.Md",
+      "docs": [
+        {
+          "id": "howtos/javascript_view",
+          "title": "Customize a view type",
+          "file": "howtos/javascript_view.md",
+          "description": "Assume we need to create a custom version of a generic view. For example, a kanban view with some",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<kanban>",
+            "<record>",
+            "<t>",
+            "BeautifulArchParser",
+            "BeautifulController",
+            "BeautifulModel",
+            "BeautifulRenderer",
+            "CustomKanbanController",
+            "an"
+          ],
+          "size_kb": 7.1
+        }
+      ]
+    },
+    "howtos/scss_tips.md": {
+      "label": "Howtos Scss Tips.Md",
+      "docs": [
+        {
+          "id": "howtos/scss_tips",
+          "title": "Write lean easy-to-maintain CSS",
+          "file": "howtos/scss_tips.md",
+          "description": "There are many ways to lean and simplify SCSS. The first step is to establish if custom code is",
+          "keywords": [
+            "<div>",
+            "<span>",
+            "achieves",
+            "already",
+            "directly",
+            "is",
+            "or",
+            "semantics"
+          ],
+          "size_kb": 5.5
+        }
+      ]
+    },
+    "howtos/standalone_owl_application.md": {
+      "label": "Howtos Standalone Owl Application.Md",
+      "docs": [
+        {
+          "id": "howtos/standalone_owl_application",
+          "title": "Create a standalone Owl application",
+          "file": "howtos/standalone_owl_application.md",
+          "description": "For any number of reasons, you may want to have a standalone Owl application that isn't a part of",
+          "keywords": [
+            "<t>",
+            "<template>",
+            "Root",
+            "YourController"
+          ],
+          "size_kb": 6.0
+        }
+      ]
+    },
+    "howtos/translations.md": {
+      "label": "Howtos Translations.Md",
+      "docs": [
+        {
+          "id": "howtos/translations",
+          "title": "Translating Modules",
+          "file": "howtos/translations.md",
+          "description": "This section explains how to provide translation abilities to your module.",
+          "keywords": [
+            "Field",
+            "IrHttp",
+            "Record",
+            "methods"
+          ],
+          "size_kb": 8.1
+        }
+      ]
+    },
+    "howtos/upgrade_custom_db.md": {
+      "label": "Howtos Upgrade Custom Db.Md",
+      "docs": [
+        {
+          "id": "howtos/upgrade_custom_db",
+          "title": "Upgrade a customized database",
+          "file": "howtos/upgrade_custom_db.md",
+          "description": "Upgrading to a new version of Odoo can be challenging, especially if the database you work on",
+          "keywords": [],
+          "size_kb": 12.1
+        }
+      ]
+    },
+    "howtos/website_themes": {
+      "label": "Website Theme How-Tos",
+      "docs": [
+        {
+          "id": "howtos/website_themes/animations",
+          "title": "Animations",
+          "file": "howtos/website_themes/animations.md",
+          "description": "Odoo uses eye-catching animations that can bring your website to life. By default, we can use three",
+          "keywords": [
+            "<div>",
+            "and",
+            "changes",
+            "on",
+            "to"
+          ],
+          "size_kb": 4.3
+        },
+        {
+          "id": "howtos/website_themes/building_blocks",
+          "title": "Building blocks",
+          "file": "howtos/website_themes/building_blocks.md",
+          "description": "Building blocks, also known as snippets, are how users design and layout pages. They are important",
+          "keywords": [
+            "<div>",
+            "<span>",
+            "<t>",
+            "<template>",
+            "AirproofLayoutAction",
+            "AirproofSnippetOption",
+            "AirproofSnippetOptionPlugin",
+            "and",
+            "into",
+            "is",
+            "on",
+            "options",
+            "required",
+            "sets"
+          ],
+          "size_kb": 42.8
+        },
+        {
+          "id": "howtos/website_themes/forms",
+          "title": "Forms",
+          "file": "howtos/website_themes/forms.md",
+          "description": "Forms in Odoo are very powerful. They are directly integrated with other applications and can be",
+          "keywords": [
+            "<div>",
+            "<form>",
+            "crm.lead",
+            "helpdesk.ticket",
+            "hr.applicant",
+            "mail.mail",
+            "project.task",
+            "res.partner",
+            "to"
+          ],
+          "size_kb": 2.7
+        },
+        {
+          "id": "howtos/website_themes/going_live",
+          "title": "Going live",
+          "file": "howtos/website_themes/going_live.md",
+          "description": "Once all the web design and development work finished, it's time to deploy it on a development or",
+          "keywords": [],
+          "size_kb": 1.8
+        },
+        {
+          "id": "howtos/website_themes/gradients",
+          "title": "Gradients",
+          "file": "howtos/website_themes/gradients.md",
+          "description": "In this chapter, you will discover how to:",
+          "keywords": [
+            "AirproofColorPickerGradientTab"
+          ],
+          "size_kb": 1.9
+        },
+        {
+          "id": "howtos/website_themes/layout",
+          "title": "Layout",
+          "file": "howtos/website_themes/layout.md",
+          "description": "In this chapter, you will learn how to:",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<header>",
+            "<record>",
+            "<t>",
+            "<template>",
+            "AirproofFooterOptionPlugin",
+            "attribute",
+            "before",
+            "true",
+            "you"
+          ],
+          "size_kb": 18.1
+        },
+        {
+          "id": "howtos/website_themes/media",
+          "title": "Media",
+          "file": "howtos/website_themes/media.md",
+          "description": "In this chapter we will see how to include media elements such as images, videos or icons within Odoo.",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "<span>",
+            "<t>"
+          ],
+          "size_kb": 3.6
+        },
+        {
+          "id": "howtos/website_themes/navigation",
+          "title": "Navigation",
+          "file": "howtos/website_themes/navigation.md",
+          "description": "You can easily modify the navigation with the Website Builder to fit your needs.",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "<t>",
+            "<template>"
+          ],
+          "size_kb": 6.8
+        },
+        {
+          "id": "howtos/website_themes/pages",
+          "title": "Pages",
+          "file": "howtos/website_themes/pages.md",
+          "description": "In this chapter, you will learn how to declare static pages.",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "<t>",
+            "<template>",
+            "to"
+          ],
+          "size_kb": 10.4
+        },
+        {
+          "id": "howtos/website_themes/setup",
+          "title": "Setup",
+          "file": "howtos/website_themes/setup.md",
+          "description": "In this chapter, you will learn:",
+          "keywords": [],
+          "size_kb": 7.5
+        },
+        {
+          "id": "howtos/website_themes/shapes",
+          "title": "Shapes",
+          "file": "howtos/website_themes/shapes.md",
+          "description": "Shapes are handy if you want to add personality to your website. In this chapter, you will learn",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "AirproofBackgroundShapesOptionPlugin",
+            "AirproofImageShapesOptionPlugin"
+          ],
+          "size_kb": 19.2
+        },
+        {
+          "id": "howtos/website_themes/theming",
+          "title": "Theming",
+          "file": "howtos/website_themes/theming.md",
+          "description": "After your development environment is fully set up, you can start building the skeleton of your",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "<span>",
+            "<template>"
+          ],
+          "size_kb": 22.2
+        },
+        {
+          "id": "howtos/website_themes/translations",
+          "title": "Translations",
+          "file": "howtos/website_themes/translations.md",
+          "description": "With Odoo, you can translate your website into different languages.",
+          "keywords": [
+            "<div>",
+            "<t>"
+          ],
+          "size_kb": 4.6
+        }
+      ]
+    },
+    "reference/backend": {
+      "label": "Server Framework Reference",
+      "docs": [
+        {
+          "id": "reference/backend/actions",
+          "title": "Actions",
+          "file": "reference/backend/actions.md",
+          "description": "Actions define the behavior of the system in response to user actions: login,",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "Many2many",
+            "Many2one",
+            "One2many"
+          ],
+          "size_kb": 17.8
+        },
+        {
+          "id": "reference/backend/data",
+          "title": "Data Files",
+          "file": "reference/backend/data.md",
+          "description": "Odoo is greatly data-driven, and a big part of modules definition is thus",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "<template>",
+            "Many2one",
+            "Reference"
+          ],
+          "size_kb": 10.2
+        },
+        {
+          "id": "reference/backend/http",
+          "title": "Web Controllers",
+          "file": "reference/backend/http.md",
+          "description": "Controllers need to provide extensibility, much like",
+          "keywords": [
+            "Extension",
+            "MyController",
+            "Restrict",
+            "and"
+          ],
+          "size_kb": 2.0
+        },
+        {
+          "id": "reference/backend/mixins",
+          "title": "Mixins and Useful Classes",
+          "file": "reference/backend/mixins.md",
+          "description": "Odoo implements some useful classes and mixins that make it easy for you to add",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<field>",
+            "<form>",
+            "<group>",
+            "<page>",
+            "<record>",
+            "<t>",
+            "@api.model",
+            "BlogPost",
+            "Boolean",
+            "BusinessExpense",
+            "BusinessTrip",
+            "Char",
+            "Float",
+            "Integer",
+            "Many2many",
+            "Many2one",
+            "MyModel",
+            "One2many"
+          ],
+          "size_kb": 41.9
+        },
+        {
+          "id": "reference/backend/module",
+          "title": "Module Manifests",
+          "file": "reference/backend/module.md",
+          "description": "The manifest file serves to declare a python package as an Odoo module",
+          "keywords": [],
+          "size_kb": 5.8
+        },
+        {
+          "id": "reference/backend/orm/changelog",
+          "title": "Changelog",
+          "file": "reference/backend/orm/changelog.md",
+          "description": "- Add support for `GROUPING SETS` for pivot views.",
+          "keywords": [
+            "@api.private",
+            "Field",
+            "Many2many",
+            "One2many"
+          ],
+          "size_kb": 7.3
+        },
+        {
+          "id": "reference/backend/orm-constraints",
+          "title": "ORM: Constraints and indexes",
+          "file": "reference/backend/orm-constraints.md",
+          "description": "Similarly to fields, you can declare [`Constraint`], [`Index`] and [`UniqueIndex`]. The name of the attribute must begin with [`_`] to avoid name clashes with field names.",
+          "keywords": [
+            "AModel",
+            "a.model"
+          ],
+          "size_kb": 0.7
+        },
+        {
+          "id": "reference/backend/orm-environment",
+          "title": "ORM: Method decorators",
+          "file": "reference/backend/orm-environment.md",
+          "description": "[[odoo.api.]][[autovacuum]][(]*[[method]][[:]][ ][[C]]*[)] [[→] [[C]]][[]](https://github.com/odoo/odoo/blob/19.0/odoo/orm/decorators.py#L295)",
+          "keywords": [
+            "@api.constrains",
+            "@api.depends",
+            "@api.depends_context",
+            "@api.model",
+            "@api.onchange",
+            "@api.ondelete",
+            "@api.private",
+            "Char",
+            "Float"
+          ],
+          "size_kb": 30.7
+        },
+        {
+          "id": "reference/backend/orm-errors",
+          "title": "ORM: Error management",
+          "file": "reference/backend/orm-errors.md",
+          "description": "The Odoo Exceptions module defines a few core exception types.",
+          "keywords": [],
+          "size_kb": 3.5
+        },
+        {
+          "id": "reference/backend/orm-fields",
+          "title": "ORM: Fields",
+          "file": "reference/backend/orm-fields.md",
+          "description": "*[class][ ]*[[odoo.fields.]][[Field]][[]](https://github.com/odoo/odoo/blob/19.0/odoo/orm/fields.py#L92)",
+          "keywords": [
+            "<div>",
+            "@api.depends",
+            "@api.model",
+            "Binary",
+            "Boolean",
+            "Char",
+            "Date",
+            "Datetime",
+            "Field",
+            "Float",
+            "Many2many",
+            "Many2one",
+            "Many2oneReference",
+            "One2many",
+            "Reference",
+            "Selection",
+            "have",
+            "provides",
+            "py"
+          ],
+          "size_kb": 54.8
+        },
+        {
+          "id": "reference/backend/orm-inheritance",
+          "title": "ORM: Inheritance and extension",
+          "file": "reference/backend/orm-inheritance.md",
+          "description": "Odoo provides three different mechanisms to extend models in a modular way:",
+          "keywords": [
+            "<div>",
+            "Char",
+            "Extension0",
+            "FirstFoo",
+            "Float",
+            "Inheritance0",
+            "Inheritance1",
+            "Keyboard",
+            "Laptop",
+            "Many2one",
+            "Reference",
+            "Screen",
+            "Selection",
+            "WrongFirstFooClassName",
+            "and",
+            "attribute",
+            "below",
+            "delegation.keyboard",
+            "delegation.laptop",
+            "delegation.screen"
+          ],
+          "size_kb": 5.0
+        },
+        {
+          "id": "reference/backend/orm-methods",
+          "title": "ORM: Common ORM methods",
+          "file": "reference/backend/orm-methods.md",
+          "description": "[[Model.]][[create]][(]*[[vals_list]][[:]][ ][[list](https://docs.python.org/3/library/stdtypes.html#list \"(in Python v3.13)\")[]]*[)] [[→] [[Self]]][[]](https://github.com/odoo/odoo/blob/19.0/odoo/orm",
+          "keywords": [
+            "Boolean",
+            "Command",
+            "Date",
+            "Datetime",
+            "Float",
+            "Integer",
+            "Many2many",
+            "Many2one",
+            "One2many",
+            "Selection"
+          ],
+          "size_kb": 35.7
+        },
+        {
+          "id": "reference/backend/orm-models",
+          "title": "ORM: Models",
+          "file": "reference/backend/orm-models.md",
+          "description": "Model fields are defined as attributes on the model itself:",
+          "keywords": [
+            "AModel",
+            "Char",
+            "Integer",
+            "ResUsers",
+            "a.model.name",
+            "for",
+            "of",
+            "once",
+            "that"
+          ],
+          "size_kb": 11.2
+        },
+        {
+          "id": "reference/backend/orm-recordsets",
+          "title": "ORM: Recordsets",
+          "file": "reference/backend/orm-recordsets.md",
+          "description": "Interactions with models and records are performed through recordsets, an ordered collection of records of the same model.",
+          "keywords": [
+            "AModel",
+            "Many2many",
+            "Many2one",
+            "One2many",
+            "a.model"
+          ],
+          "size_kb": 4.1
+        },
+        {
+          "id": "reference/backend/performance",
+          "title": "Performance",
+          "file": "reference/backend/performance.md",
+          "description": "Profiling is about analysing the execution of a program and measure aggregated data. These data can",
+          "keywords": [
+            "Char"
+          ],
+          "size_kb": 12.5
+        },
+        {
+          "id": "reference/backend/reports",
+          "title": "QWeb Reports",
+          "file": "reference/backend/reports.md",
+          "description": "Reports are written in HTML/QWeb, like website views in Odoo. You can use",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "<span>",
+            "<t>",
+            "<template>",
+            "ParticularReport",
+            "report.module.report_name"
+          ],
+          "size_kb": 10.0
+        },
+        {
+          "id": "reference/backend/security",
+          "title": "Security in Odoo",
+          "file": "reference/backend/security.md",
+          "description": "Aside from manually managing access using custom code, Odoo provides two main",
+          "keywords": [
+            "<div>",
+            "<t>",
+            "Domain",
+            "Field",
+            "Html"
+          ],
+          "size_kb": 20.3
+        },
+        {
+          "id": "reference/backend/testing",
+          "title": "Testing Odoo",
+          "file": "reference/backend/testing.md",
+          "description": "::: {role=\"main\"}",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "NiceTest",
+            "SmallTest",
+            "TestModelA",
+            "WebsiteVisitorTests",
+            "decorator",
+            "inherit"
+          ],
+          "size_kb": 36.1
+        }
+      ]
+    },
+    "reference/cli.md": {
+      "label": "Reference Cli.Md",
+      "docs": [
+        {
+          "id": "reference/cli",
+          "title": "Command-line interface (CLI)",
+          "file": "reference/cli.md",
+          "description": "The CLI *command-line interface* offers several functionalities related to Odoo. You can use it",
+          "keywords": [],
+          "size_kb": 18.4
+        }
+      ]
+    },
+    "reference/external_api.md": {
+      "label": "Reference External Api.Md",
+      "docs": [
+        {
+          "id": "reference/external_api",
+          "title": "External JSON-2 API",
+          "file": "reference/external_api.md",
+          "description": "Odoo is usually extended internally via modules, but many of its features and all of its data are",
+          "keywords": [
+            "@api.model"
+          ],
+          "size_kb": 20.6
+        }
+      ]
+    },
+    "reference/external_rpc_api.md": {
+      "label": "Reference External Rpc Api.Md",
+      "docs": [
+        {
+          "id": "reference/external_rpc_api",
+          "title": "External RPC API",
+          "file": "reference/external_rpc_api.md",
+          "description": "Odoo is usually extended internally via modules, but many of its features and",
+          "keywords": [
+            "Binary",
+            "Char",
+            "Date",
+            "Datetime",
+            "Integer",
+            "Many2many",
+            "Many2one",
+            "One2many",
+            "Text"
+          ],
+          "size_kb": 32.8
+        }
+      ]
+    },
+    "reference/extract_api.md": {
+      "label": "Reference Extract Api.Md",
+      "docs": [
+        {
+          "id": "reference/extract_api",
+          "title": "Extract API",
+          "file": "reference/extract_api.md",
+          "description": ".. |IAP| replace:: IAP",
+          "keywords": [],
+          "size_kb": 23.2
+        }
+      ]
+    },
+    "reference/frontend": {
+      "label": "Frontend Framework Reference",
+      "docs": [
+        {
+          "id": "reference/frontend/assets",
+          "title": "Assets",
+          "file": "reference/frontend/assets.md",
+          "description": "Managing assets in Odoo is not as straightforward as it is in some other apps.",
+          "keywords": [
+            "<record>"
+          ],
+          "size_kb": 12.3
+        },
+        {
+          "id": "reference/frontend/error_handling",
+          "title": "Error handling",
+          "file": "reference/frontend/error_handling.md",
+          "description": "In programming, error handling is a complex topic with many pitfalls, and it can",
+          "keywords": [
+            "MyComponent",
+            "The",
+            "in",
+            "when"
+          ],
+          "size_kb": 26.6
+        },
+        {
+          "id": "reference/frontend/framework_overview",
+          "title": "Framework Overview",
+          "file": "reference/frontend/framework_overview.md",
+          "description": "The Odoo Javascript framework is a set of features/building blocks provided by",
+          "keywords": [
+            "<field>",
+            "<t>",
+            "MyComponent",
+            "MyFieldChar",
+            "also",
+            "and",
+            "description"
+          ],
+          "size_kb": 17.4
+        },
+        {
+          "id": "reference/frontend/hooks",
+          "title": "Hooks",
+          "file": "reference/frontend/hooks.md",
+          "description": "`Owl hooks <https://github.com/odoo/owl/blob/master/doc/reference/hooks.md>`_ are a",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<t>",
+            "Comp",
+            "CustomView",
+            "DropMenu",
+            "MyComponent",
+            "MyPopover"
+          ],
+          "size_kb": 5.8
+        },
+        {
+          "id": "reference/frontend/javascript_modules",
+          "title": "Javascript Modules",
+          "file": "reference/frontend/javascript_modules.md",
+          "description": "Odoo supports three different kinds of javascript files:",
+          "keywords": [],
+          "size_kb": 10.4
+        },
+        {
+          "id": "reference/frontend/javascript_reference",
+          "title": "Javascript Reference",
+          "file": "reference/frontend/javascript_reference.md",
+          "description": "This document presents the Odoo Javascript framework. This",
+          "keywords": [
+            "<button>",
+            "<field>",
+            "<record>",
+            "IrHttp",
+            "MyClientAction",
+            "MySystrayComponent",
+            "PadField",
+            "SomeComponent",
+            "and",
+            "has",
+            "itself",
+            "name"
+          ],
+          "size_kb": 49.6
+        },
+        {
+          "id": "reference/frontend/mobile",
+          "title": "Mobile JavaScript",
+          "file": "reference/frontend/mobile.md",
+          "description": "In Odoo 10.0 we released a mobile app which allows you to access all **Odoo apps**",
+          "keywords": [],
+          "size_kb": 5.8
+        },
+        {
+          "id": "reference/frontend/odoo_editor",
+          "title": "Odoo Editor",
+          "file": "reference/frontend/odoo_editor.md",
+          "description": "Odoo Editor is Odoo's own rich text editor. Its sources can be found in the",
+          "keywords": [],
+          "size_kb": 4.7
+        },
+        {
+          "id": "reference/frontend/owl_components",
+          "title": "Owl components",
+          "file": "reference/frontend/owl_components.md",
+          "description": "The Odoo Javascript framework uses a custom component framework called Owl. It",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<span>",
+            "<t>",
+            "IncorrectComponent",
+            "MyComponent",
+            "MyTemplateComponent",
+            "Parent",
+            "to"
+          ],
+          "size_kb": 23.0
+        },
+        {
+          "id": "reference/frontend/patching_code",
+          "title": "Patching code",
+          "file": "reference/frontend/patching_code.md",
+          "description": "Sometimes, we need to customize the way the UI works.  Many common needs are",
+          "keywords": [
+            "MyClass",
+            "The",
+            "in",
+            "method"
+          ],
+          "size_kb": 5.9
+        },
+        {
+          "id": "reference/frontend/qweb",
+          "title": "QWeb Templates",
+          "file": "reference/frontend/qweb.md",
+          "description": "QWeb is the primary templating_ engine used by Odoo\\ [#othertemplates]_. It",
+          "keywords": [
+            "<div>",
+            "<t>"
+          ],
+          "size_kb": 22.1
+        },
+        {
+          "id": "reference/frontend/registries",
+          "title": "Registries",
+          "file": "reference/frontend/registries.md",
+          "description": "Registries are (ordered) key/value maps. They are the main web client extension",
+          "keywords": [
+            "MySystrayItem",
+            "props",
+            "that"
+          ],
+          "size_kb": 7.9
+        },
+        {
+          "id": "reference/frontend/services",
+          "title": "Services",
+          "file": "reference/frontend/services.md",
+          "description": "Services are long lived pieces of code that provide a feature. They may be",
+          "keywords": [
+            "<div>",
+            "MyComponent",
+            "SepiaEffect",
+            "that"
+          ],
+          "size_kb": 21.2
+        },
+        {
+          "id": "reference/frontend/unit_testing/hoot",
+          "title": "HOOT",
+          "file": "reference/frontend/unit_testing/hoot.md",
+          "description": "HOOT is a testing framework written with Owl whose",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<form>",
+            "name"
+          ],
+          "size_kb": 47.4
+        },
+        {
+          "id": "reference/frontend/unit_testing/mock_server",
+          "title": "Mock server",
+          "file": "reference/frontend/unit_testing/mock_server.md",
+          "description": "Test cases can range in complexity; from testing the return value of a simple helper",
+          "keywords": [
+            "<field>",
+            "<form>",
+            "Char",
+            "Date",
+            "ResPartner",
+            "and",
+            "date",
+            "defined",
+            "extension",
+            "fields",
+            "res.partner"
+          ],
+          "size_kb": 13.0
+        },
+        {
+          "id": "reference/frontend/unit_testing/web_helpers",
+          "title": "Web test helpers",
+          "file": "reference/frontend/unit_testing/web_helpers.md",
+          "description": "After the [\"@odoo/hoot\"](./hoot) module, the second most-solicited module",
+          "keywords": [
+            "<field>",
+            "as"
+          ],
+          "size_kb": 6.5
+        },
+        {
+          "id": "reference/frontend/unit_testing",
+          "title": "JavaScript Unit Testing",
+          "file": "reference/frontend/unit_testing.md",
+          "description": ":show-toc:",
+          "keywords": [],
+          "size_kb": 3.0
+        }
+      ]
+    },
+    "reference/standard_modules": {
+      "label": "Standard Modules Reference",
+      "docs": [
+        {
+          "id": "reference/standard_modules/account",
+          "title": "Account Module Reference",
+          "file": "reference/standard_modules/account.md",
+          "description": "API reference for the `Account` module. See Odoo source code for full docstrings.",
+          "keywords": [],
+          "size_kb": 0.3
+        },
+        {
+          "id": "reference/standard_modules/payment/payment_method",
+          "title": "Payment Method",
+          "file": "reference/standard_modules/payment/payment_method.md",
+          "description": "",
+          "keywords": [],
+          "size_kb": 0.2
+        },
+        {
+          "id": "reference/standard_modules/payment/payment_provider",
+          "title": "Payment Provider",
+          "file": "reference/standard_modules/payment/payment_provider.md",
+          "description": "::: {role=\"main\"}",
+          "keywords": [],
+          "size_kb": 0.3
+        },
+        {
+          "id": "reference/standard_modules/payment/payment_token",
+          "title": "Payment Token",
+          "file": "reference/standard_modules/payment/payment_token.md",
+          "description": "::: {role=\"main\"}",
+          "keywords": [],
+          "size_kb": 0.2
+        },
+        {
+          "id": "reference/standard_modules/payment/payment_transaction",
+          "title": "Payment Transaction",
+          "file": "reference/standard_modules/payment/payment_transaction.md",
+          "description": "::: {role=\"main\"}",
+          "keywords": [],
+          "size_kb": 0.3
+        },
+        {
+          "id": "reference/standard_modules/payment",
+          "title": "Payment Module Reference",
+          "file": "reference/standard_modules/payment.md",
+          "description": "API reference for the `Payment` module. See Odoo source code for full docstrings.",
+          "keywords": [],
+          "size_kb": 1.7
+        }
+      ]
+    },
+    "reference/upgrades": {
+      "label": "Upgrade Reference",
+      "docs": [
+        {
+          "id": "reference/upgrades/upgrade_scripts",
+          "title": "Upgrade scripts",
+          "file": "reference/upgrades/upgrade_scripts.md",
+          "description": "An upgrade script is a Python file containing a function called `migrate`, which the upgrade",
+          "keywords": [],
+          "size_kb": 3.3
+        },
+        {
+          "id": "reference/upgrades/upgrade_utils",
+          "title": "Upgrade utils",
+          "file": "reference/upgrades/upgrade_utils.md",
+          "description": "::: {role=\"main\"}",
+          "keywords": [
+            "<div>",
+            "allows",
+            "can",
+            "is",
+            "py",
+            "update_field_usage",
+            "would",
+            "wraps"
+          ],
+          "size_kb": 128.9
+        }
+      ]
+    },
+    "reference/user_interface": {
+      "label": "User Interface Reference",
+      "docs": [
+        {
+          "id": "reference/user_interface/icons",
+          "title": "UI icons",
+          "file": "reference/user_interface/icons.md",
+          "description": "Odoo's user interface mostly relies on `FontAwesome4 icons <https://fontawesome.com/v4/icons/>`_.",
+          "keywords": [
+            "<t>",
+            "in"
+          ],
+          "size_kb": 1.1
+        },
+        {
+          "id": "reference/user_interface/scss_inheritance",
+          "title": "SCSS inheritance",
+          "file": "reference/user_interface/scss_inheritance.md",
+          "description": "Managing SCSS assets in Odoo is not as straightforward as it is in some other environments, but it's",
+          "keywords": [],
+          "size_kb": 2.6
+        },
+        {
+          "id": "reference/user_interface/view_architectures/activity",
+          "title": "Activity View",
+          "file": "reference/user_interface/view_architectures/activity.md",
+          "description": "The Activity view is used to display the activities linked to the records. The",
+          "keywords": [
+            "<activity>"
+          ],
+          "size_kb": 1.9
+        },
+        {
+          "id": "reference/user_interface/view_architectures/calendar",
+          "title": "Calendar View",
+          "file": "reference/user_interface/view_architectures/calendar.md",
+          "description": "Calendar views display records as events in a daily, weekly, monthly or yearly",
+          "keywords": [
+            "<calendar>",
+            "<field>"
+          ],
+          "size_kb": 9.2
+        },
+        {
+          "id": "reference/user_interface/view_architectures/cohort",
+          "title": "Cohort View",
+          "file": "reference/user_interface/view_architectures/cohort.md",
+          "description": "The cohort view is used to display and understand the way some data changes over",
+          "keywords": [
+            "<field>"
+          ],
+          "size_kb": 3.9
+        },
+        {
+          "id": "reference/user_interface/view_architectures/form",
+          "title": "Form View",
+          "file": "reference/user_interface/view_architectures/form.md",
+          "description": "Form views are used to display the data from a single record. They are composed of regular HTML_",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<field>",
+            "<footer>",
+            "<form>",
+            "<group>",
+            "<header>",
+            "<notebook>",
+            "<page>",
+            "<sheet>",
+            "<span>",
+            "Binary",
+            "Char",
+            "Many2many",
+            "One2many"
+          ],
+          "size_kb": 30.1
+        },
+        {
+          "id": "reference/user_interface/view_architectures/gantt",
+          "title": "Gantt View",
+          "file": "reference/user_interface/view_architectures/gantt.md",
+          "description": "Gantt views appropriately display Gantt charts (for scheduling).",
+          "keywords": [
+            "<gantt>"
+          ],
+          "size_kb": 8.7
+        },
+        {
+          "id": "reference/user_interface/view_architectures/graph",
+          "title": "Graph View",
+          "file": "reference/user_interface/view_architectures/graph.md",
+          "description": "The graph view is used to visualize aggregations over a number of records or",
+          "keywords": [
+            "<field>",
+            "<graph>"
+          ],
+          "size_kb": 2.9
+        },
+        {
+          "id": "reference/user_interface/view_architectures/grid",
+          "title": "Grid View",
+          "file": "reference/user_interface/view_architectures/grid.md",
+          "description": "This view is a work in progress and may have to be expanded or altered.",
+          "keywords": [
+            "<button>",
+            "<field>"
+          ],
+          "size_kb": 9.7
+        },
+        {
+          "id": "reference/user_interface/view_architectures/intro",
+          "title": "View Architectures",
+          "file": "reference/user_interface/view_architectures/intro.md",
+          "description": "The architecture of a view is defined by XML data interpreted by the JavaScript framework.",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<field>",
+            "<form>",
+            "<group>"
+          ],
+          "size_kb": 10.7
+        },
+        {
+          "id": "reference/user_interface/view_architectures/kanban",
+          "title": "Kanban View",
+          "file": "reference/user_interface/view_architectures/kanban.md",
+          "description": "Kanban views are used as a `kanban board <https://en.wikipedia.org/wiki/Kanban_board>`_",
+          "keywords": [
+            "<button>",
+            "<field>",
+            "<footer>",
+            "<header>",
+            "<kanban>",
+            "<t>"
+          ],
+          "size_kb": 17.3
+        },
+        {
+          "id": "reference/user_interface/view_architectures/list",
+          "title": "List View",
+          "file": "reference/user_interface/view_architectures/list.md",
+          "description": "The root element of list views is `list` (the previous name was `tree`).",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<field>",
+            "<group>",
+            "<header>",
+            "<span>",
+            "Many2many",
+            "Many2one",
+            "One2many"
+          ],
+          "size_kb": 23.4
+        },
+        {
+          "id": "reference/user_interface/view_architectures/map",
+          "title": "Map View",
+          "file": "reference/user_interface/view_architectures/map.md",
+          "description": "This view is able to display records on a map and the routes between them. The records are represented by pins. It also allows the visualization of fields from the model in a popup tied to the record'",
+          "keywords": [
+            "1",
+            "<field>"
+          ],
+          "size_kb": 3.6
+        },
+        {
+          "id": "reference/user_interface/view_architectures/pivot",
+          "title": "Pivot View",
+          "file": "reference/user_interface/view_architectures/pivot.md",
+          "description": "The pivot view is used to visualize aggregations as a `pivot table`_. Its root",
+          "keywords": [
+            "<field>",
+            "<pivot>"
+          ],
+          "size_kb": 3.0
+        },
+        {
+          "id": "reference/user_interface/view_architectures/qweb",
+          "title": "Qweb View",
+          "file": "reference/user_interface/view_architectures/qweb.md",
+          "description": "QWeb views are standard [reference/qweb](reference/qweb) templates inside a view's",
+          "keywords": [],
+          "size_kb": 1.8
+        },
+        {
+          "id": "reference/user_interface/view_architectures/search",
+          "title": "Search View",
+          "file": "reference/user_interface/view_architectures/search.md",
+          "description": "Search views are different from other view types in that they are not used to display content.",
+          "keywords": [
+            "<field>",
+            "<group>",
+            "<search>",
+            "Field",
+            "Many2many",
+            "Many2one"
+          ],
+          "size_kb": 19.2
+        },
+        {
+          "id": "reference/user_interface/view_records",
+          "title": "View records",
+          "file": "reference/user_interface/view_records.md",
+          "description": "Views are what define how records should be displayed to end-users. They are specified in XML and",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<notebook>",
+            "<page>",
+            "<record>",
+            "<span>"
+          ],
+          "size_kb": 8.4
+        }
+      ]
+    },
+    "tutorials/backend.md": {
+      "label": "Tutorials Backend.Md",
+      "docs": [
+        {
+          "id": "tutorials/backend",
+          "title": "Building a Module",
+          "file": "tutorials/backend.md",
+          "description": "Odoo uses a client/server architecture in which clients are web browsers",
+          "keywords": [
+            "<button>",
+            "<calendar>",
+            "<div>",
+            "<field>",
+            "<form>",
+            "<gantt>",
+            "<graph>",
+            "<group>",
+            "<header>",
+            "<kanban>",
+            "<menuitem>",
+            "<notebook>",
+            "<page>",
+            "<pivot>",
+            "<record>",
+            "<search>",
+            "<sheet>",
+            "<t>",
+            "@api.constrains",
+            "@api.depends"
+          ],
+          "size_kb": 44.3
+        }
+      ]
+    },
+    "tutorials/define_module_data.md": {
+      "label": "Tutorials Define Module Data.Md",
+      "docs": [
+        {
+          "id": "tutorials/define_module_data",
+          "title": "Define module data",
+          "file": "tutorials/define_module_data.md",
+          "description": "Master data is usually part of the technical or business requirements for the module. In other",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "Command"
+          ],
+          "size_kb": 12.4
+        }
+      ]
+    },
+    "tutorials/discover_js_framework": {
+      "label": "JavaScript Framework Tutorial",
+      "docs": [
+        {
+          "id": "tutorials/discover_js_framework/01_owl_components",
+          "title": "Chapter 1: Owl components",
+          "file": "tutorials/discover_js_framework/01_owl_components.md",
+          "description": "This chapter introduces the `Owl framework <https://github.com/odoo/owl>`_, a tailor-made component",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<span>",
+            "<t>",
+            "Counter",
+            "attributes",
+            "name",
+            "subclassing",
+            "values"
+          ],
+          "size_kb": 19.2
+        },
+        {
+          "id": "tutorials/discover_js_framework/02_build_a_dashboard",
+          "title": "Chapter 2: Build a dashboard",
+          "file": "tutorials/discover_js_framework/02_build_a_dashboard.md",
+          "description": "The first part of this tutorial introduced you to most of Owl ideas. It is now time to learn",
+          "keywords": [
+            "<t>",
+            "ExampleComponentLoader"
+          ],
+          "size_kb": 17.4
+        }
+      ]
+    },
+    "tutorials/importable_modules.md": {
+      "label": "Tutorials Importable Modules.Md",
+      "docs": [
+        {
+          "id": "tutorials/importable_modules",
+          "title": "Write importable modules",
+          "file": "tutorials/importable_modules.md",
+          "description": "Although, as developers, we prefer to have the full power of Python to write our modules,",
+          "keywords": [
+            "<button>",
+            "<field>",
+            "<header>",
+            "<record>",
+            "Datetime",
+            "Id",
+            "Many2one",
+            "Model",
+            "in",
+            "selection",
+            "to"
+          ],
+          "size_kb": 41.7
+        }
+      ]
+    },
+    "tutorials/master_odoo_web_framework": {
+      "label": "Advanced Web Framework",
+      "docs": [
+        {
+          "id": "tutorials/master_odoo_web_framework/01_build_clicker_game",
+          "title": "Chapter 1: Build a Clicker game",
+          "file": "tutorials/master_odoo_web_framework/01_build_clicker_game.md",
+          "description": "For this project, we will build together a `clicker game <https://en.wikipedia.org/wiki/Incremental_game>`_,",
+          "keywords": [
+            "from",
+            "model",
+            "with",
+            "wrap"
+          ],
+          "size_kb": 17.3
+        },
+        {
+          "id": "tutorials/master_odoo_web_framework/02_create_gallery_view",
+          "title": "Chapter 2: Create a Gallery View",
+          "file": "tutorials/master_odoo_web_framework/02_create_gallery_view.md",
+          "description": "Let us see how one can create a new view, completely from scratch. In a way, it is not very",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "<t>",
+            "MyCustomArchParser",
+            "MyExtendedGalleryRenderer",
+            "in"
+          ],
+          "size_kb": 15.8
+        },
+        {
+          "id": "tutorials/master_odoo_web_framework/03_customize_kanban_view",
+          "title": "Chapter 3: Customize a kanban view",
+          "file": "tutorials/master_odoo_web_framework/03_customize_kanban_view.md",
+          "description": "We have gained an understanding of the numerous capabilities offered by the web framework. As a",
+          "keywords": [
+            "the"
+          ],
+          "size_kb": 6.9
+        }
+      ]
+    },
+    "tutorials/mixins.md": {
+      "label": "Tutorials Mixins.Md",
+      "docs": [
+        {
+          "id": "tutorials/mixins",
+          "title": "Reuse code with mixins",
+          "file": "tutorials/mixins.md",
+          "description": "If you need to interface with common Odoo features such as the chatter, you can rely on",
+          "keywords": [],
+          "size_kb": 0.6
+        }
+      ]
+    },
+    "tutorials/pdf_reports.md": {
+      "label": "Tutorials Pdf Reports.Md",
+      "docs": [
+        {
+          "id": "tutorials/pdf_reports",
+          "title": "Build PDF Reports",
+          "file": "tutorials/pdf_reports.md",
+          "description": "We were previously [introduced to QWeb](server_framework_101/14_qwebintro)",
+          "keywords": [
+            "<div>",
+            "<span>",
+            "<t>",
+            "<template>",
+            "in"
+          ],
+          "size_kb": 13.7
+        }
+      ]
+    },
+    "tutorials/restrict_data_access.md": {
+      "label": "Tutorials Restrict Data Access.Md",
+      "docs": [
+        {
+          "id": "tutorials/restrict_data_access",
+          "title": "Restrict access to data",
+          "file": "tutorials/restrict_data_access.md",
+          "description": "So far we have mostly concerned ourselves with implementing useful features.",
+          "keywords": [
+            "<field>",
+            "<record>"
+          ],
+          "size_kb": 20.2
+        }
+      ]
+    },
+    "tutorials/server_framework_101": {
+      "label": "Server Framework Tutorial",
+      "docs": [
+        {
+          "id": "tutorials/server_framework_101/01_architecture",
+          "title": "Chapter 1: Architecture Overview",
+          "file": "tutorials/server_framework_101/01_architecture.md",
+          "description": "Odoo follows a `multitier architecture`_, meaning that the presentation, the business",
+          "keywords": [],
+          "size_kb": 4.6
+        },
+        {
+          "id": "tutorials/server_framework_101/02_newapp",
+          "title": "Chapter 2: A New Application",
+          "file": "tutorials/server_framework_101/02_newapp.md",
+          "description": "The purpose of this chapter is to lay the foundation for the creation of a completely new Odoo module.",
+          "keywords": [],
+          "size_kb": 3.9
+        },
+        {
+          "id": "tutorials/server_framework_101/03_basicmodel",
+          "title": "Chapter 3: Models And Basic Fields",
+          "file": "tutorials/server_framework_101/03_basicmodel.md",
+          "description": "At the end of the [previous chapter](02_newapp), we were able to",
+          "keywords": [
+            "Boolean",
+            "Char",
+            "Date",
+            "Datetime",
+            "Field",
+            "Float",
+            "Id",
+            "Many2one",
+            "Model",
+            "Selection",
+            "TestModel",
+            "Text",
+            "test_model"
+          ],
+          "size_kb": 11.5
+        },
+        {
+          "id": "tutorials/server_framework_101/04_securityintro",
+          "title": "Chapter 4: Security - A Brief Introduction",
+          "file": "tutorials/server_framework_101/04_securityintro.md",
+          "description": "In the [previous chapter](03_basicmodel), we created our first table",
+          "keywords": [],
+          "size_kb": 5.2
+        },
+        {
+          "id": "tutorials/server_framework_101/05_firstui",
+          "title": "Chapter 5: Finally, Some UI To Play With",
+          "file": "tutorials/server_framework_101/05_firstui.md",
+          "description": "Now that we've created our new [model](03_basicmodel) and its",
+          "keywords": [
+            "<field>",
+            "<menuitem>",
+            "<record>",
+            "Char",
+            "Date",
+            "Datetime",
+            "Field"
+          ],
+          "size_kb": 10.6
+        },
+        {
+          "id": "tutorials/server_framework_101/06_basicviews",
+          "title": "Chapter 6: Basic Views",
+          "file": "tutorials/server_framework_101/06_basicviews.md",
+          "description": "We have seen in the [previous chapter](05_firstui) that Odoo is able",
+          "keywords": [
+            "<field>",
+            "<form>",
+            "<group>",
+            "<notebook>",
+            "<page>",
+            "<search>",
+            "<sheet>"
+          ],
+          "size_kb": 8.3
+        },
+        {
+          "id": "tutorials/server_framework_101/07_relations",
+          "title": "Chapter 7: Relations Between Models",
+          "file": "tutorials/server_framework_101/07_relations.md",
+          "description": "The [previous chapter](06_basicviews) covered the creation of custom",
+          "keywords": [
+            "Many2many",
+            "Many2one",
+            "One2many"
+          ],
+          "size_kb": 10.9
+        },
+        {
+          "id": "tutorials/server_framework_101/08_compute_onchange",
+          "title": "Chapter 8: Computed Fields And Onchanges",
+          "file": "tutorials/server_framework_101/08_compute_onchange.md",
+          "description": "The [relations between models](07_relations) are a key component of",
+          "keywords": [
+            "@api.depends",
+            "@api.onchange",
+            "Char",
+            "Field",
+            "Float",
+            "Many2many",
+            "Many2one",
+            "One2many",
+            "TestComputed",
+            "TestOnchange",
+            "definitions",
+            "test.computed",
+            "test.onchange"
+          ],
+          "size_kb": 12.6
+        },
+        {
+          "id": "tutorials/server_framework_101/09_actions",
+          "title": "Chapter 9: Ready For Some Action?",
+          "file": "tutorials/server_framework_101/09_actions.md",
+          "description": "So far we have mostly built our module by declaring fields and views. We just introduced business",
+          "keywords": [
+            "<button>",
+            "<field>",
+            "<form>",
+            "<header>",
+            "<sheet>",
+            "Char",
+            "TestAction",
+            "test.action"
+          ],
+          "size_kb": 4.8
+        },
+        {
+          "id": "tutorials/server_framework_101/10_constraints",
+          "title": "Chapter 10: Constraints",
+          "file": "tutorials/server_framework_101/10_constraints.md",
+          "description": "The [previous chapter](09_actions) introduced the ability to add",
+          "keywords": [
+            "@api.constrains",
+            "Date"
+          ],
+          "size_kb": 4.3
+        },
+        {
+          "id": "tutorials/server_framework_101/11_sprinkles",
+          "title": "Chapter 11: Add The Sprinkles",
+          "file": "tutorials/server_framework_101/11_sprinkles.md",
+          "description": "Our real estate module now makes sense from a business perspective. We created",
+          "keywords": [
+            "<field>",
+            "<form>",
+            "<search>",
+            "@api.depends",
+            "Char",
+            "Many2one",
+            "One2many",
+            "TestModel",
+            "TestModelLine",
+            "test_model",
+            "test_model_line"
+          ],
+          "size_kb": 20.4
+        },
+        {
+          "id": "tutorials/server_framework_101/12_inheritance",
+          "title": "Chapter 12: Inheritance",
+          "file": "tutorials/server_framework_101/12_inheritance.md",
+          "description": "A powerful aspect of Odoo is its modularity. A module is dedicated to a business need, but",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "@api.model",
+            "Char",
+            "InheritedModel",
+            "TestModel",
+            "test_model"
+          ],
+          "size_kb": 9.3
+        },
+        {
+          "id": "tutorials/server_framework_101/13_other_module",
+          "title": "Chapter 13: Interact With Other Modules",
+          "file": "tutorials/server_framework_101/13_other_module.md",
+          "description": "In the [previous chapter](12_inheritance), we used inheritance to",
+          "keywords": [
+            "Command",
+            "InheritedModel",
+            "One2many"
+          ],
+          "size_kb": 6.8
+        },
+        {
+          "id": "tutorials/server_framework_101/14_qwebintro",
+          "title": "Chapter 14: A Brief History Of QWeb",
+          "file": "tutorials/server_framework_101/14_qwebintro.md",
+          "description": "So far the interface design of our real estate module has been rather limited. Building",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<group>",
+            "<kanban>",
+            "<page>",
+            "<t>"
+          ],
+          "size_kb": 5.0
+        },
+        {
+          "id": "tutorials/server_framework_101/15_final_word",
+          "title": "Chapter 15: The final word",
+          "file": "tutorials/server_framework_101/15_final_word.md",
+          "description": "We will start refactoring the code to match to the Odoo coding guidelines. The guidelines aim",
+          "keywords": [],
+          "size_kb": 1.0
+        }
+      ]
+    },
+    "tutorials/setup_guide.md": {
+      "label": "Tutorials Setup Guide.Md",
+      "docs": [
+        {
+          "id": "tutorials/setup_guide",
+          "title": "Setup guide",
+          "file": "tutorials/setup_guide.md",
+          "description": "Depending on the intended use case, there are multiple ways to install Odoo. For developers of the",
+          "keywords": [],
+          "size_kb": 8.8
+        }
+      ]
+    },
+    "tutorials/unit_tests.md": {
+      "label": "Tutorials Unit Tests.Md",
+      "docs": [
+        {
+          "id": "tutorials/unit_tests",
+          "title": "Safeguard your code with unit tests",
+          "file": "tutorials/unit_tests.md",
+          "description": "**Reference**:",
+          "keywords": [
+            "AtInstallTestCase",
+            "EstateTestCase",
+            "PostInstallTestCase",
+            "and",
+            "can",
+            "name",
+            "that",
+            "with"
+          ],
+          "size_kb": 12.8
+        }
+      ]
+    },
+    "tutorials/web.md": {
+      "label": "Tutorials Web.Md",
+      "docs": [
+        {
+          "id": "tutorials/web",
+          "title": "Customizing the web client",
+          "file": "tutorials/web.md",
+          "description": "This guide is about creating modules for Odoo's web client.",
+          "keywords": [
+            "<button>",
+            "<div>",
+            "<field>",
+            "<menuitem>",
+            "<record>",
+            "<span>",
+            "<t>",
+            "@api.model",
+            "Char",
+            "Text",
+            "already",
+            "and",
+            "attributes",
+            "defines",
+            "directly",
+            "in",
+            "message_of_the_day",
+            "must",
+            "named",
+            "oepetstore.message_of_the_day"
+          ],
+          "size_kb": 72.5
+        }
+      ]
+    },
+    "tutorials/website_theme": {
+      "label": "Website Theme Tutorial",
+      "docs": [
+        {
+          "id": "tutorials/website_theme/01_theming",
+          "title": "Chapter 1 - Theming",
+          "file": "tutorials/website_theme/01_theming.md",
+          "description": "Now that you have Odoo installed and your server is running locally, it's time to create your own",
+          "keywords": [
+            "<field>",
+            "<record>"
+          ],
+          "size_kb": 7.3
+        },
+        {
+          "id": "tutorials/website_theme/02_build_website",
+          "title": "Chapter 2 - Build your website",
+          "file": "tutorials/website_theme/02_build_website.md",
+          "description": "Now that the theme has been set up, let's move on to creating the content.",
+          "keywords": [
+            "<div>",
+            "<field>",
+            "<record>",
+            "<t>"
+          ],
+          "size_kb": 6.6
+        },
+        {
+          "id": "tutorials/website_theme/03_customisation_part1",
+          "title": "Chapter 3 - Customisation, Part I",
+          "file": "tutorials/website_theme/03_customisation_part1.md",
+          "description": "You've adjusted Odoo and Bootstrap variables and set presets, yet you still notice disparities",
+          "keywords": [
+            "<field>",
+            "<record>",
+            "<t>",
+            "<template>"
+          ],
+          "size_kb": 14.2
+        },
+        {
+          "id": "tutorials/website_theme/04_customisation_part2",
+          "title": "Chapter 4 - Customisation, Part II",
+          "file": "tutorials/website_theme/04_customisation_part2.md",
+          "description": "Shapes are decorative elements that can be applied to backgrounds or images. They are SVG files",
+          "keywords": [
+            "<div>",
+            "<span>"
+          ],
+          "size_kb": 11.6
+        },
+        {
+          "id": "tutorials/website_theme/05_dynamic_templates",
+          "title": "Chapter 5 - Dynamic templates",
+          "file": "tutorials/website_theme/05_dynamic_templates.md",
+          "description": "Now, let's adapt the dynamic sections of the website. As you may know, some pages such as those for",
+          "keywords": [],
+          "size_kb": 5.9
+        },
+        {
+          "id": "tutorials/website_theme/06_going_live",
+          "title": "Chapter 6 - Going live",
+          "file": "tutorials/website_theme/06_going_live.md",
+          "description": "Congratulations! Your client has a beautifully designed homepage and contact page, and the eCommerce",
+          "keywords": [
+            "<field>",
+            "<record>"
+          ],
+          "size_kb": 3.9
+        }
+      ]
+    }
+  }
+}
